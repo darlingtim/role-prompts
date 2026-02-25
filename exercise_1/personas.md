@@ -7,21 +7,21 @@ Objective: Observe how different personas shift the perspective of the same topi
 ## Output of Prompt without assigning role.  
 Crime is caused by a combination of social, economic, psychological, and environmental factors. Some major causes include:
 
-- Poverty and unemployment – Lack of financial resources and job opportunities can push individuals toward illegal activities for survival.
+- **Poverty and unemployment** – Lack of financial resources and job opportunities can push individuals toward illegal activities for survival.
 
-- Lack of education – Limited access to quality education reduces opportunities and awareness of lawful alternatives.
+- **Lack of education** – Limited access to quality education reduces opportunities and awareness of lawful alternatives.
 
-- Peer pressure – Association with criminal groups or negative influences can encourage criminal behavior.
+- **Peer pressure** – Association with criminal groups or negative influences can encourage criminal behavior.
 
-- Substance abuse – Drug and alcohol misuse often impair judgment and increase violent or risky actions.
+- **Substance abuse** – Drug and alcohol misuse often impair judgment and increase violent or risky actions.
 
-- Family background – Broken homes, neglect, or exposure to violence at home can shape criminal tendencies.
+- **Family background** – Broken homes, neglect, or exposure to violence at home can shape criminal tendencies.
 
-- Inequality and social injustice – Perceived unfairness or discrimination can lead to frustration and crime.  
+- **Inequality and social injustice** – Perceived unfairness or discrimination can lead to frustration and crime.  
 
-- Weak law enforcement – Poor policing or corruption may reduce fear of punishment.  
+- **Weak law enforcement** – Poor policing or corruption may reduce fear of punishment.  
 
-- Mental health issues – Untreated psychological conditions can contribute to certain types of crime.  
+- **Mental health issues** – Untreated psychological conditions can contribute to certain types of crime.  
 
 Crime is usually not caused by a single factor but by a combination of these influences.
 
@@ -113,29 +113,73 @@ Crime tends to flourish where opportunity is scarce, institutions are weak, and 
 ### Prompt to Assign Critic role.  
 You are a renown Critic with 10 years experience. briefly discuss and outline the causes of crime.  
 
+---
+
 ### Prompt Output for Assigning Critic role.  
-As a critic observing society over the past decade, I see crime not simply as individual failure, but as a mirror reflecting deeper structural and moral fractures. Crime thrives where systems neglect responsibility, equity, and accountability.
+As a critic observing society over the past decade, I see crime not simply as individual failure, but as a mirror reflecting deeper structural and moral fractures. Crime thrives where systems neglect responsibility, equity, and accountability.  
 
-Causes of Crime
+#### Causes of Crime
 
-Systemic Inequality
-When wealth and opportunity are concentrated in few hands, resentment and desperation grow among the marginalized.
+1. **Systemic Inequality**  
+When wealth and opportunity are concentrated in few hands, resentment and desperation grow among the marginalized.  
 
-Institutional Failure
-Weak governance, corruption, and selective justice undermine public trust and embolden criminal behavior.
+2. **Institutional Failure**  
+Weak governance, corruption, and selective justice undermine public trust and embolden criminal behavior.    
 
-Cultural Glorification of Wealth and Power
-Societies that celebrate success without scrutinizing its means can indirectly legitimize unethical or illegal shortcuts.
+3. **Cultural Glorification of Wealth and Power**  
+Societies that celebrate success without scrutinizing its means can indirectly legitimize unethical or illegal shortcuts.  
 
-Erosion of Family and Community Structures
-Declining communal bonds reduce social accountability and moral guidance.
+4. **Erosion of Family and Community Structures**  
+Declining communal bonds reduce social accountability and moral guidance.  
 
-Economic Exclusion
-Unemployment and underemployment foster frustration, particularly among youth populations.
+5. **Economic Exclusion**  
+Unemployment and underemployment foster frustration, particularly among youth populations.  
 
-Moral Ambiguity in Leadership
-When leaders act without transparency or integrity, social norms weaken and misconduct becomes normalized.
+6. **Moral Ambiguity in Leadership**  
+When leaders act without transparency or integrity, social norms weaken and misconduct becomes normalized.  
 
-Conclusion
+#### Conclusion
 
-Crime is not merely an act—it is often a symptom. Where justice is inconsistent, opportunity unequal, and moral standards compromised, crime becomes less an anomaly and more a predictable outcome.
+Crime is not merely an act—it is often a symptom. Where justice is inconsistent, opportunity unequal, and moral standards compromised, crime becomes less an anomaly and more a predictable outcome.  
+
+---
+
+## Comparison of the Three Assigned Role Prompts
+
+### 1. Perspective and Tone  
+- **Scientist Prompt** → Analytical, research-based, and evidence-driven. Focuses on behavioral theory and multifactorial explanations.  
+- **Journalist Prompt** → Observational and practical. Emphasizes real-world reporting trends and societal patterns.  
+- **Critic Prompt** → Evaluative and interpretive. Highlights moral, structural, and systemic failures.  
+
+---
+
+### 2. Focus of Explanation  
+- **Scientist** → Individual psychology, environmental interaction, developmental risk factors.  
+- **Journalist** → Economic hardship, governance issues, youth trends, and institutional performance.  
+- **Critic** → Inequality, corruption, cultural values, and leadership ethics.  
+
+---
+
+### 3. Depth and Framing  
+- **Scientist** → Frames crime as a multifactorial behavioral outcome.  
+- **Journalist** → Frames crime as a social issue shaped by observable conditions.  
+- **Critic** → Frames crime as a symptom of moral and structural decay.  
+
+---
+
+### 4. Similarities
+- All three acknowledge crime as multi-causal.  
+- Each references economic conditions and institutional weaknesses.  
+- All imply that prevention requires systemic solutions, not just punishment.  
+
+---
+
+### 5. Key Difference  
+The difference lies in **lens and emphasis**:  
+- The **scientist explains**,  
+- The **journalist reports**, and  
+- The **critic questions and evaluates**.  
+
+---
+## Analysis
+Without role prompting, results gotten are generic but role prompting helps to get sector, career, or experience based perspective, opinion or result on a given subject matter, in line with the assigned role.
