@@ -182,4 +182,4 @@ The difference lies in **lens and emphasis**:
 
 ---
 ## Analysis
-Without role prompting, results gotten are generic but role prompting helps to get sector, career, or experience based perspective, opinion or result on a given subject matter, in line with the assigned role.
+Without role prompting, results gotten were generic but role prompting helped to get sector, career, or experience based perspective, opinion or result on a given subject matter, in line with the assigned role.
