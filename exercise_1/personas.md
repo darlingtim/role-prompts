@@ -176,9 +176,9 @@ Crime is not merely an act—it is often a symptom. Where justice is inconsisten
 
 ### 5. Key Difference  
 The difference lies in **lens and emphasis**:  
-- The **scientist explains**,  
-- The **journalist reports**, and  
-- The **critic questions and evaluates**.  
+- The **scientist `explains`**,  
+- The **journalist `reports`**, and  
+- The **critic `questions` and `evaluates`**.  
 
 ---
 ## Analysis
