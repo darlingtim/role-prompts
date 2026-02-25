@@ -45,7 +45,8 @@ Dear Mr. Timothy,
 
 We are pleased to inform you that you have been shortlisted for an interview with Learn2Earn NG.
 
-Following a careful review of your application, we believe your qualifications and experience align well with the objectives of our program. We would therefore like to invite you to attend an interview as scheduled below:
+Following a careful review of your application, we believe your qualifications and experience align well with the objectives of our program.  
+We would therefore like to invite you to attend an interview as scheduled below:
 
 Date: [Insert Date]
 Time: [Insert Time]
@@ -53,7 +54,8 @@ Venue/Platform: [Insert Location or Virtual Meeting Link]
 
 The interview will provide an opportunity to discuss your background in more detail and to share further information about Learn2Earn NG.
 
-Kindly confirm your availability by replying to this email at your earliest convenience. Should you require any clarification or need to request an alternative time, please do not hesitate to contact us.
+Kindly confirm your availability by replying to this email at your earliest convenience.  
+Should you require any clarification or need to request an alternative time, please do not hesitate to contact us.
 
 We look forward to your response and to speaking with you soon.
 
